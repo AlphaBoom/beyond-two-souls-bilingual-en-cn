@@ -6,7 +6,7 @@
 
 ## 安装
 
-1. 打开 [Actions](https://github.com/AlphaBoom/beyond-two-souls-bilingual-en-cn/actions/workflows/build.yml?query=branch%3Amain+is%3Asuccess)，进入最近一次成功的构建，下载页面底部的 `BeyondTwoSouls-Bilingual-EN-CN` 并解压（下载需要登录 GitHub）。
+1. 从 [Releases](https://github.com/AlphaBoom/beyond-two-souls-bilingual-en-cn/releases/latest) 下载 `BeyondTwoSouls-Bilingual-EN-CN.zip` 并解压。
 2. 退出游戏，把 `BeyondBilingual.exe` 放到游戏文件夹，也就是 `BeyondTwoSouls_Steam.exe` 所在的位置。
 3. 双击运行，输入 `1` 后按回车。首次安装需要生成字幕，通常几分钟内完成，会占用约 130 MB 空间。
 4. 在游戏设置里把字幕语言设为“简体中文”，并开启字幕。
@@ -55,6 +55,10 @@ python -m unittest discover -s tests
 | `bts_bilingual/text.py` | 解析文本表，合并中英文 |
 | `bts_bilingual/font.py` | 重建字幕字体和图集 |
 | `bts_bilingual/patch.py` | 生成备份，安装与还原 |
+
+## 发布新版本
+
+修改 `bts_bilingual/__init__.py` 里的版本号并提交，再推送对应的标签（例如 `v1.0.1`），工作流会自动构建并发布到 Release。
 
 ## 声明
 
