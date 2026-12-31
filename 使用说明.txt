@@ -1,0 +1,16 @@
+《超凡双生》（BEYOND: Two Souls）Steam 版 中英双语字幕
+
+安装
+  1. 退出游戏。
+  2. 把 BeyondBilingual.exe 放到游戏文件夹（BeyondTwoSouls_Steam.exe 所在的位置）。
+     在 Steam 里右键游戏 → 管理 → 浏览本地文件，即可打开该文件夹。
+  3. 双击 BeyondBilingual.exe，输入 1 后按回车。
+     首次安装会从你的游戏文件生成双语字幕，通常需要几分钟。
+  4. 在游戏设置里把字幕语言设为“简体中文”，并开启字幕。
+
+还原
+  再次双击 BeyondBilingual.exe，输入 2 后按回车。
+
+注意
+  “双语字幕MOD”文件夹里的 patch.zip 是原始数据的备份，还原时需要，请勿删除。
+  游戏更新或在 Steam 里验证过文件后，双语字幕会失效，重新安装一次即可。

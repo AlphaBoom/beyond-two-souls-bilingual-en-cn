@@ -1,0 +1,7 @@
+__pycache__/
+build/
+dist/
+*.spec
+# 由玩家本机的游戏文件生成，含游戏数据，不能提交
+patch.zip*
+双语字幕MOD/
